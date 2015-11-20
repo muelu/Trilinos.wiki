@@ -9,12 +9,12 @@ $ git remote add muelu-dev git@github.com:muelu/Trilinos
 ````
 1. Developer Joe wants some code reviewed:
 Creates a branch “joe-cool-feature-1”, works on a cool feature, commits to that branch and pushes it to muelu/Trilinos:
-      $ git push muelu-dev <name_of_local_branch>:<name_of_remote_branch>
-2. Joe does pull request against muelu/Trilinos, and lets people know when the branch is ready to be reviewed
+      `$ git push muelu-dev <name_of_local_branch>:<name_of_remote_branch>`
+2. Joe does pull request against `muelu/Trilinos`, and lets people know when the branch is ready to be reviewed
 3. Other developers can comment on that PR
-4. If the PR is fine, and no changes are required, Joe runs the checkin script against trilinos/Trilinos
-  * Use --rebase version to avoid merges
-  * Use --no-rebase to be a merge
+4. If the PR is fine, and no changes are required, Joe runs the checkin script against `trilinos/Trilinos`
+  * Use `--rebase` version to avoid merges
+  * Use `--no-rebase` to be a merge
 5. Else (further work is required), Joe creates a new branch “joe-cool-feature-2”cleans up/refactors the commits
   * The easiest way is to be on the branch “joe-cool-feature-1” and do 
     * git co -b “joe-cool-feature-2”
