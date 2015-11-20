@@ -15,9 +15,9 @@ Creates a branch “joe-cool-feature-1”, works on a cool feature, commits to t
 4. If the PR is fine, and no changes are required, Joe runs the checkin script against `trilinos/Trilinos`
   * Use `--rebase` version to avoid merges
   * Use `--no-rebase` to be a merge
-5. Else (further work is required), Joe creates a new branch “joe-cool-feature-2”cleans up/refactors the commits
-  * The easiest way is to be on the branch “joe-cool-feature-1” and do 
-    * git co -b “joe-cool-feature-2”
+5. Else (further work is required), Joe creates a new branch "joe-cool-feature-2" and cleans up and/or refactors the commits:
+  * The easiest way is to be on the branch "joe-cool-feature-1" and do 
+    * `git co -b "joe-cool-feature-2"`
 Then continue with step 2.
 
 Dealing with issues
