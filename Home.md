@@ -2,11 +2,11 @@ MueLu pull requests
 
 Initial fork of trilinos/Trilinos into muelu/Trilinos
 Locally, each developers has
-
+````
 $ git clone git@github.com:trilinos/Trilinos
 $ cd Trilinos
 $ git remote add muelu-dev git@github.com:muelu/Trilinos
-
+````
 Developer Joe wants some code reviewed:
 Creates a branch “joe-cool-feature-1”, works on a cool feature, commits to that branch and pushes it to muelu/Trilinos:
       $ git push muelu-dev <name_of_local_branch>:<name_of_remote_branch>
