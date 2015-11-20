@@ -23,9 +23,9 @@ Then continue with step 2.
 Dealing with issues
 
 
-Scenario 1: Issue opened by MueLu developer
-Open against muelu/Trilinos
-After code review and pushing to trilinos/Trilinos, close muelu/Trilinos issue by referencing commit in trilinos/Trilinos
+* Scenario 1: Issue opened by MueLu developer
+  * Open against muelu/Trilinos
+  * After code review and pushing to trilinos/Trilinos, close muelu/Trilinos issue by referencing commit in trilinos/Trilinos
 
 Keep trilinos/Trilinos and muelu/Trilinos sync’ed
 origin -> trilinos/Trilinos, master tracks origin/master
