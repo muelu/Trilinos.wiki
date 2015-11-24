@@ -1,7 +1,6 @@
 ## MueLu pull requests
 
 These are instructions on how to submit pull requests for changes to MueLu.
-Initial fork of trilinos/Trilinos into muelu/Trilinos
 
 ### Step 1
 Locally, you should:
