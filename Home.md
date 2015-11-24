@@ -1,21 +1,30 @@
 ## MueLu pull requests
 
+These are instructions on how to submit pull requests for changes to MueLu.
 Initial fork of trilinos/Trilinos into muelu/Trilinos
-Locally, each developers has
+
+### Step 1
+Locally, you should:
 ````
 $ git clone git@github.com:trilinos/Trilinos
 $ cd Trilinos
 $ git remote add muelu-dev git@github.com:muelu/Trilinos
 ````
-1. Developer Joe wants some code reviewed:
-Creates a branch “joe-cool-feature-1”, works on a cool feature, commits to that branch and pushes it to muelu/Trilinos
-   * `$ git push muelu-dev <name_of_local_branch>:<name_of_remote_branch>`
-2. Joe does pull request against `muelu/Trilinos`, and lets people know when the branch is ready to be reviewed
-3. Other developers can comment on that PR
-  1. If the PR is fine, and no changes are required, Joe runs the checkin script against `trilinos/Trilinos`
+
+### Step 2
+
+1. When you are developing a feature that you would like to be reviewed:
+   * Create a branch:
+     * `$ git checkout -b "joe-cool-feature-1"`
+   * Commit the code for the feature to that branch.
+   * Push the branch to muelu/Trilinos:
+     * `$ git push muelu-dev joe-cool-feature-1:<name_of_remote_branch>`
+2. On https://github.com/muelu/Trilinos, navigate to the branch you just created.  Click the green "New pull request" button to create a pull request against `muelu/Trilinos`.  This lets other developers know that the branch is ready to be reviewed.
+3. Other developers can comment on that pull request.
+  1. If it is fine, and no changes are required, run the checkin script against `trilinos/Trilinos`
     * Use `--rebase` version to avoid merges
     * Use `--no-rebase` to be a merge
-  2. If the PR requires further work, Joe creates a new branch "joe-cool-feature-2" and cleans up and/or refactors the commits:
+  2. If the request requires further work, create a new branch "joe-cool-feature-2" and cleans up and/or refactor the commits:
     * The easiest way is to be on the branch "joe-cool-feature-1" and do `git co -b "joe-cool-feature-2"`
 
 4. Continue with step 2.
